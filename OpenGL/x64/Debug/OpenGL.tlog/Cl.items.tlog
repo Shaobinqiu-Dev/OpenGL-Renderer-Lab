@@ -1,1 +1,6 @@
 E:\Dev\C++\OpenGL\OpenGL\OpenGL\src\Application.cpp;E:\Dev\C++\OpenGL\OpenGL\OpenGL\x64\Debug\Application.obj
+E:\Dev\C++\OpenGL\OpenGL\OpenGL\src\IndexBuffer.cpp;E:\Dev\C++\OpenGL\OpenGL\OpenGL\x64\Debug\IndexBuffer.obj
+E:\Dev\C++\OpenGL\OpenGL\OpenGL\src\Renderer.cpp;E:\Dev\C++\OpenGL\OpenGL\OpenGL\x64\Debug\Renderer.obj
+E:\Dev\C++\OpenGL\OpenGL\OpenGL\src\Shader.cpp;E:\Dev\C++\OpenGL\OpenGL\OpenGL\x64\Debug\Shader.obj
+E:\Dev\C++\OpenGL\OpenGL\OpenGL\src\VertexArray.cpp;E:\Dev\C++\OpenGL\OpenGL\OpenGL\x64\Debug\VertexArray.obj
+E:\Dev\C++\OpenGL\OpenGL\OpenGL\src\VertexBuffer.cpp;E:\Dev\C++\OpenGL\OpenGL\OpenGL\x64\Debug\VertexBuffer.obj

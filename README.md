@@ -1,5 +1,11 @@
 ## Changelog
 
+### Ninth commit
+- **Refactor** Wrapped the index buffer into its own class, so element buffer creation, binding and cleanup live in one place instead of raw calls in the render loop
+- **Refactor** Wrapped the vertex buffer, vertex array and attribute layout into classes, so uploading vertex data and describing its layout are handled together
+- **Refactor** Wrapped shader parsing, compilation and linking into a `Shader` class, along with binding and uniform updates, so the render loop no longer touches raw shader calls
+- **Refactor** Extracted the draw calls into a dedicated renderer class, so the main file only sets up the window and hands the work over
+
 ### Eighth commit
 - **Build** Requested a core profile context when creating the window (OpenGL version and core profile hints), so the removed legacy APIs — immediate mode and the fixed-function vertex pipeline — are no longer available
 - **Added** Created a vertex array object (VAO) and bound it before configuring the vertex buffer and attribute layout, so that state is stored in the VAO and travels with it
